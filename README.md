@@ -4,59 +4,84 @@ A hands-on learning journal for building Tableau skills from the ground up. Work
 
 ## Learning roadmap
 
-### 1. Get set up
+### 1️⃣ Tableau Foundations
 - Learn the difference between Tableau Desktop, Tableau Public, and Tableau Cloud/Server.
 - Install Tableau Public or use the Tableau product available to you.
-- Find the Data pane, worksheet tabs, shelves, Marks card, Show Me, and toolbar.
+- Explore the Data pane, worksheet tabs, shelves, Marks card, Show Me, and toolbar.
+- Understand workbooks, worksheets, dashboards, and stories.
 - **Practice:** Open a sample workbook and identify where fields, filters, and chart types live.
 
 > Tableau Public is a free way to practice, but anything you publish there is publicly visible. Do not publish private, sensitive, or confidential data.
 
-### 2. Connect to data
-- Connect to a spreadsheet or CSV and inspect the Data Source page.
-- Understand fields, data types, geographic roles, and the difference between a live connection and an extract.
-- Learn how tables relate; distinguish relationships, joins, and unions at a basic level.
-- **Practice:** Connect a small dataset, check field types, and correct one incorrectly typed field.
+### 2️⃣ Connect & Prepare Data
+- Connect to spreadsheets, text files, databases, and other available data sources.
+- Inspect the Data Source page; review field names, data types, and geographic roles.
+- Compare live connections and extracts, and learn when to use each.
+- Understand relationships, joins, unions, and data blending.
+- **Practice:** Connect a small dataset, correct a field's data type, and relate two tables.
 
-### 3. Understand fields and build first charts
-- Distinguish dimensions from measures and discrete fields from continuous fields.
-- Learn how aggregation works (for example, `SUM`, `AVG`, and `COUNT`).
-- Build a text table, bar chart, line chart, and scatter plot by dragging fields to shelves.
-- Use the Marks card to change color, size, label, and detail.
-- **Practice:** Compare a measure across categories, then show how it changes over time.
+### 3️⃣ Worksheets & Chart Basics
+- Distinguish dimensions and measures, and discrete and continuous fields.
+- Learn how aggregation works with `SUM`, `AVG`, `MIN`, `MAX`, and `COUNT`.
+- Build text tables, bars, lines, areas, scatter plots, and highlight tables.
+- Use the Marks card to control color, size, labels, detail, and tooltips.
+- Sort, group, filter, and use hierarchies to explore the view.
+- **Practice:** Compare a measure across categories and show how it changes over time.
 
-### 4. Explore and explain the data
-- Add filters, sort and group values, and use hierarchies to drill down.
-- Create a calculated field with a simple arithmetic or conditional expression.
-- Use table calculations such as percent of total and running total; note how addressing and partitioning affect results.
-- Add annotations and tooltips that explain what a viewer should notice.
-- **Practice:** Find one useful trend and write a one-sentence takeaway supported by the view.
+### 4️⃣ Calculated Fields & Functions
+- Create calculated fields; use operators, parentheses, and the calculation editor.
+- Understand row-level calculations, aggregate calculations, and data types.
+- Use logical expressions such as `IF`, `ELSEIF`, `CASE`, `AND`, `OR`, and `NOT`.
+- Apply numeric functions such as `ABS`, `ROUND`, `CEILING`, and `FLOOR`.
+- Work with strings using functions such as `CONTAINS`, `LEFT`, `RIGHT`, `TRIM`, and `SPLIT`.
+- Use date functions such as `DATEPART`, `DATETRUNC`, `DATEADD`, and `DATEDIFF`.
+- Handle missing values with `ISNULL`, `IFNULL`, and `ZN`; compare aggregate functions such as `SUM`, `AVG`, `COUNT`, and `COUNTD`.
+- Explore table calculations such as running totals, percent of total, rank, and moving averages.
+- Learn Level of Detail expressions: `FIXED`, `INCLUDE`, and `EXCLUDE`.
+- **Practice:** Create a KPI calculation, a conditional label, and a year-over-year comparison.
 
-### 5. Build an interactive dashboard
-- Combine worksheets in a dashboard and arrange them for a clear reading order.
-- Add and format titles, legends, filters, and dashboard actions.
-- Try a parameter and a calculated field to let the viewer change a view.
-- Check layout at different window sizes and remove visual clutter.
-- **Practice:** Make a one-page dashboard with a headline, two complementary charts, and at least one working filter or action.
+### 5️⃣ Analytics, Maps & Advanced Views
+- Add reference lines, bands, distributions, trend lines, and forecasts.
+- Build geographic views with generated latitude/longitude, map layers, and spatial roles.
+- Use bins, sets, groups, and parameters to explore different segments.
+- Understand table-calculation addressing and partitioning.
+- **Practice:** Create a map or analytical view that answers a specific question.
 
-### 6. Polish, publish, and share
+### 6️⃣ Dashboards & Stories
+- Combine worksheets in a dashboard and arrange them in a clear reading order.
+- Add and format titles, legends, filters, containers, and device layouts.
+- Create filter, highlight, and navigation actions.
+- Use parameters with calculated fields to let viewers change a view.
+- Build a story to explain findings in sequence.
+- **Practice:** Make a one-page dashboard with two complementary charts and at least one working action.
+
+### 7️⃣ Data Modeling & Tableau Prep
+- Review relationships, joins, unions, pivots, and data blending in more depth.
+- Clean, reshape, and combine data with Tableau Prep when available.
+- Understand extracts, refreshes, and basic performance considerations.
+- **Practice:** Document a small cleaning flow and validate its output against the source.
+
+### 8️⃣ Polish, Publish & Collaborate
 - Choose chart types that fit the question; use color consistently and label only what helps.
-- Validate totals and filters against the source data.
-- Add context, definitions, and a clear title so the dashboard can stand on its own.
+- Validate totals, calculations, and filters against the source data.
+- Add context, definitions, and clear titles so a dashboard can stand on its own.
 - Save a packaged workbook when appropriate and learn the publishing options available to you.
-- **Practice:** Ask someone to use the dashboard without instructions; improve any confusing parts.
+- **Practice:** Ask someone to use the dashboard without instructions; improve anything confusing.
 
-### 7. Capstone
-Pick a public, non-sensitive dataset and answer one concrete question. Create a workbook with a cleaned data source, at least three useful views, and an interactive dashboard. Document the question, key findings, design choices, and anything you would improve next.
+### 📊 Project #1 — Sales Dashboard
+Use a public, non-sensitive dataset to build an interactive dashboard. Include a KPI, a trend over time, a category comparison, and at least one filter or action. Document the question, key findings, and calculation choices.
+
+### 📊 Capstone Project
+Pick a public, non-sensitive dataset and answer one concrete question. Create a workbook with a prepared data source, at least three useful views, and an interactive dashboard or story. Document the question, key findings, design choices, and anything you would improve next.
 
 ## Progress tracker
 
-- [ ] Set up Tableau and explore the interface
-- [ ] Connect to and inspect a dataset
-- [ ] Build and format basic charts
-- [ ] Use filters and a calculated field
-- [ ] Create an interactive dashboard
-- [ ] Validate and share a capstone project
+- [ ] Explore Tableau and connect to a dataset
+- [ ] Prepare data and build basic charts
+- [ ] Create calculated fields, including logical, date, and table calculations
+- [ ] Build an analytical view, map, or advanced chart
+- [ ] Create an interactive dashboard or story
+- [ ] Validate, publish, and share a project
 
 ## Notes template
 
