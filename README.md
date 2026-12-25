@@ -39,6 +39,7 @@ A hands-on learning journal for building Tableau skills from the ground up. Work
 - Explore table calculations such as running totals, percent of total, rank, and moving averages.
 - Learn Level of Detail expressions: `FIXED`, `INCLUDE`, and `EXCLUDE`.
 - **Practice:** Create a KPI calculation, a conditional label, and a year-over-year comparison.
+- **Full guide:** [Tableau Calculations & Functions From Scratch](docs/tableau-calculations.md)
 
 ### 5️⃣ Analytics, Maps & Advanced Views
 - Add reference lines, bands, distributions, trend lines, and forecasts.
@@ -79,6 +80,7 @@ Pick a public, non-sensitive dataset and answer one concrete question. Create a 
 - [ ] Explore Tableau and connect to a dataset
 - [ ] Prepare data and build basic charts
 - [ ] Create calculated fields, including logical, date, and table calculations
+- [ ] Work through the [Tableau calculations guide](docs/tableau-calculations.md)
 - [ ] Build an analytical view, map, or advanced chart
 - [ ] Create an interactive dashboard or story
 - [ ] Validate, publish, and share a project
